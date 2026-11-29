@@ -17,17 +17,28 @@ O objetivo é registrar minha evolução no desenvolvimento de software utilizan
 ## 🛠️ Tecnologias e ferramentas
 
 - Java
+- OnlineGDB
 - Git
 - GitHub
 
 ## 📂 Exercícios desenvolvidos
 
-| Exercício | Descrição | Conceitos aplicados |
+Os exercícios estão organizados por grupos de estudo, de acordo com os conceitos praticados e a evolução do aprendizado.
+
+| Grupo | Conteúdo | Exercícios publicados |
 | --- | --- | --- |
-| [Operações aritméticas](exercicios/FirstProject.java) | Soma e subtração de números decimais. | Variáveis e operadores aritméticos. |
-| [Conversão de temperatura](exercicios/CelsiusParaFahrenheit.java) | Conversão de Celsius para Fahrenheit. | Tipos numéricos e expressões matemáticas. |
-| [Conversão de tempo](exercicios/HorasMinutosSegundos.java) | Conversão de horas para minutos e segundos. | Variáveis e operações matemáticas. |
-| [Cálculo de desconto](exercicios/variaveis.java) | Cálculo do preço de um produto após a aplicação de desconto. | Porcentagem, variáveis e operadores. |
+| 01 | [Variáveis e operadores](exercicios/01-variaveis-e-operadores/README.md) | 9 |
+| 02 | Entrada de dados | Em breve |
+| 03 | Estruturas condicionais | Em breve |
+| 04 | Laços de repetição | Em breve |
+| 05 | Arrays | Em breve |
+| 06 | Strings e caracteres | Em breve |
+| 07 | Funções matemáticas | Em breve |
+| 08 | Exercícios integradores | Em breve |
+
+**Total de exercícios publicados: 9**
+
+Cada grupo contará com um índice de exercícios, uma descrição dos programas e os principais conceitos praticados.
 
 ## 🚀 Projetos pessoais
 
@@ -46,15 +57,22 @@ Aplicação de console que realiza o sorteio aleatório de livros para auxiliar 
 
 - [x] Variáveis e tipos de dados
 - [x] Operadores aritméticos
+- [x] Expressões matemáticas
+- [x] Cálculos de porcentagem
+- [x] Conversão de unidades de medida
 - [x] Saída de dados no console
+- [x] Formatação de saída com printf
+- [x] Convenções de nomenclatura em Java
 - [x] Arrays
 - [x] Geração de números aleatórios
 
-### Próximas etapas de estudo
+### Próximas etapas de estudo e revisão
 
 - [ ] Entrada de dados com Scanner
 - [ ] Estruturas condicionais
 - [ ] Laços de repetição
+- [ ] Strings e caracteres
+- [ ] Funções matemáticas
 - [ ] Métodos
 - [ ] Coleções em Java
 - [ ] Programação orientada a objetos
