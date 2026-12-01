@@ -28,7 +28,7 @@ Os exercícios estão organizados por grupos de estudo, de acordo com os conceit
 | Grupo | Conteúdo | Exercícios publicados |
 | --- | --- | --- |
 | 01 | [Variáveis e operadores](exercicios/01-variaveis-e-operadores/README.md) | 9 |
-| 02 | Entrada de dados | Em breve |
+| 02 | [Entrada de dados com Scanner](exercicios/02-entrada-de-dados/README.md) | 4 |
 | 03 | Estruturas condicionais | Em breve |
 | 04 | Laços de repetição | Em breve |
 | 05 | Arrays | Em breve |
@@ -36,7 +36,7 @@ Os exercícios estão organizados por grupos de estudo, de acordo com os conceit
 | 07 | Funções matemáticas | Em breve |
 | 08 | Exercícios integradores | Em breve |
 
-**Total de exercícios publicados: 9**
+**Total de exercícios publicados: 13**
 
 Cada grupo contará com um índice de exercícios, uma descrição dos programas e os principais conceitos praticados.
 
@@ -63,12 +63,15 @@ Aplicação de console que realiza o sorteio aleatório de livros para auxiliar 
 - [x] Saída de dados no console
 - [x] Formatação de saída com printf
 - [x] Convenções de nomenclatura em Java
+- [x] Entrada de dados com Scanner
+- [x] Leitura de números inteiros e decimais
+- [x] Declaração de constantes com final
+- [x] Organização em entrada, processamento e saída
 - [x] Arrays
 - [x] Geração de números aleatórios
 
 ### Próximas etapas de estudo e revisão
 
-- [ ] Entrada de dados com Scanner
 - [ ] Estruturas condicionais
 - [ ] Laços de repetição
 - [ ] Strings e caracteres
